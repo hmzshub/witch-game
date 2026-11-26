@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://da7cy7v11edhj"]
+
+[ext_resource type="Texture2D" uid="uid://eb058inkfhgb" path="res://environment/4.png" id="1_splo0"]
+[ext_resource type="Texture2D" uid="uid://bwnfpmk2wgjix" path="res://environment/6.png" id="1_xehqc"]
+[ext_resource type="Texture2D" uid="uid://7m5leyj6kwt3" path="res://environment/8.png" id="2_splo0"]
+[ext_resource type="Texture2D" uid="uid://c0ox8o5d13eio" path="res://environment/5.png" id="3_xehqc"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_bv7oe"]
+distance = -1939.0
+
+[node name="background" type="Node2D" unique_id=384759217]
+position = Vector2(968, 330)
+
+[node name="4" type="Sprite2D" parent="." unique_id=1928085881]
+position = Vector2(-392, -1.5)
+scale = Vector2(0.5989583, 0.61018515)
+texture = ExtResource("1_splo0")
+
+[node name="5" type="Sprite2D" parent="." unique_id=1692516798]
+position = Vector2(-377.25, -36.99996)
+scale = Vector2(0.61640626, 0.47777778)
+texture = ExtResource("3_xehqc")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1423451107]
+position = Vector2(-391.5, 2)
+scale = Vector2(0.60260415, 0.61296296)
+texture = ExtResource("1_xehqc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D2" unique_id=254585820]
+position = Vector2(949, 476)
+rotation = 1.5707964
+shape = SubResource("WorldBoundaryShape2D_bv7oe")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=145469369]
+position = Vector2(-367.43753, 6)
+scale = Vector2(0.62454426, 0.6273148)
+texture = ExtResource("2_splo0")
