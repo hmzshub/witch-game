@@ -1,11 +1,20 @@
-extends AnimatedSprite2D
+extends CharacterBody2D
 
+const SPEED:= 100.0
 
-# Called when the node enters the scene tree for the first time.
+@onready var anim: AnimatedSprite2D = $AnimatedSprite2D
+
 func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+	anim.play("idle")
+	
+func _physics_process(_dekta: float) -> void:
+	var dir := Input.get_vector("ui_left", "ui_right","ui_up","ui_down")
+	velocity = dir*SPEED
+	move_and_slide()
+	
+	if dir == Vector2.ZERO:
+		anim.play("idle")
+	else:
+		anim.play("run")
+		if dir.x !=0:
+			anim.flip_h = dir.x < 0
