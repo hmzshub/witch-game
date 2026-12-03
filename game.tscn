@@ -1,10 +1,3 @@
 [gd_scene format=3 uid="uid://c34w043oysus0"]
 
-[ext_resource type="PackedScene" uid="uid://da7cy7v11edhj" path="res://background.tscn" id="1_80nbo"]
-[ext_resource type="PackedScene" uid="uid://cdsqy6vgp5u4y" path="res://witch.tscn" id="2_e2o6t"]
-
 [node name="game" type="Node2D" unique_id=1053769074]
-
-[node name="background" parent="." unique_id=384759217 instance=ExtResource("1_80nbo")]
-
-[node name="witch" parent="." unique_id=2029309297 instance=ExtResource("2_e2o6t")]

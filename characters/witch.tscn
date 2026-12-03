@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://cksoahbl2vhwi"]
+
+[ext_resource type="Texture2D" uid="uid://c6hfl18lgnxa8" path="res://Player & Npc/Player Sprite-export.png" id="1_0vurm"]
+[ext_resource type="Script" uid="uid://b6onl3b74d5gn" path="res://characters/witch.gd" id="1_sxcu8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sxcu8"]
+atlas = ExtResource("1_0vurm")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qtjf3"]
+atlas = ExtResource("1_0vurm")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_huv2r"]
+atlas = ExtResource("1_0vurm")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_me0a0"]
+atlas = ExtResource("1_0vurm")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gm1ms"]
+atlas = ExtResource("1_0vurm")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6myvl"]
+atlas = ExtResource("1_0vurm")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5eooo"]
+atlas = ExtResource("1_0vurm")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b3xcq"]
+atlas = ExtResource("1_0vurm")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2psml"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sxcu8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qtjf3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_huv2r")
+}],
+"loop": 0,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_me0a0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gm1ms")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6myvl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5eooo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b3xcq")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhq4k"]
+size = Vector2(10, 6)
+
+[node name="witch" type="CharacterBody2D" unique_id=21340144]
+motion_mode = 1
+script = ExtResource("1_sxcu8")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1264772598]
+sprite_frames = SubResource("SpriteFrames_2psml")
+animation = &"idle"
+frame = 2
+frame_progress = 1.0
+offset = Vector2(0, -13)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1820656126]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_bhq4k")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=78283088]
+position = Vector2(0, -3)
