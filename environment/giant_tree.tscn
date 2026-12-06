@@ -3,13 +3,13 @@
 [ext_resource type="Texture2D" uid="uid://dxtiufyh77yl6" path="res://Objects/Giant_Tree.png" id="1_dxfbv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bhq4k"]
-size = Vector2(198, 50)
+size = Vector2(198, 30)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gmmjd"]
 size = Vector2(28.370487, 69.11407)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_v6evf"]
-size = Vector2(21, 62.787445)
+size = Vector2(21, 113.09819)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5ww5m"]
 size = Vector2(66.21524, 12.0144615)
@@ -35,7 +35,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 430, 445)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2011654937]
-position = Vector2(-11, -18)
+position = Vector2(-11, -28)
 shape = SubResource("RectangleShape2D_bhq4k")
 
 [node name="Shadow" type="Sprite2D" parent="." unique_id=1387449166]
@@ -52,8 +52,8 @@ rotation = 0.7227755
 shape = SubResource("RectangleShape2D_gmmjd")
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=421082935]
-position = Vector2(81.05666, 36.08142)
-rotation = 2.5749032
+position = Vector2(67, 20)
+rotation = 2.3345668
 shape = SubResource("RectangleShape2D_v6evf")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1739856538]
