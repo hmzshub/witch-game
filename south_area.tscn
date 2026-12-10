@@ -2,8 +2,11 @@
 
 [ext_resource type="PackedScene" uid="uid://cksoahbl2vhwi" path="res://characters/witch.tscn" id="1_3usjb"]
 [ext_resource type="TileSet" uid="uid://df7orn1cgtq72" path="res://ground_tileset.tres" id="1_g6inv"]
+[ext_resource type="Script" uid="uid://bxalbkgfk4mtd" path="res://map_area.gd" id="1_m5chb"]
+[ext_resource type="PackedScene" uid="uid://m62wskke5l1s" path="res://area_exit.tscn" id="4_d3vcu"]
 
 [node name="SouthArea" type="Node2D" unique_id=483358667]
+script = ExtResource("1_m5chb")
 
 [node name="ground" type="TileMapLayer" parent="." unique_id=988454568]
 position = Vector2(11, 0)
@@ -16,3 +19,14 @@ tile_set = ExtResource("1_g6inv")
 y_sort_enabled = true
 
 [node name="witch" parent="objects" unique_id=21340144 instance=ExtResource("1_3usjb")]
+position = Vector2(322, 83)
+
+[node name="Spawns" type="Node2D" parent="." unique_id=807305361]
+
+[node name="from_hub" type="Marker2D" parent="Spawns" unique_id=992440615]
+position = Vector2(325, 64)
+
+[node name="AreaExit" parent="." unique_id=1308000385 instance=ExtResource("4_d3vcu")]
+position = Vector2(324, 4)
+target_scene = "uid://dtvfdbie0cb0j"
+spawn_name = "from_south"

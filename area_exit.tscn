@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://m62wskke5l1s"]
+
+[ext_resource type="Script" uid="uid://b4mdna8korsa3" path="res://area_exit.gd" id="1_20lp5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhq4k"]
+size = Vector2(64, 16)
+
+[node name="AreaExit" type="Area2D" unique_id=1308000385]
+script = ExtResource("1_20lp5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2136464837]
+shape = SubResource("RectangleShape2D_bhq4k")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
